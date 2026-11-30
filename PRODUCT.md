@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-**Astro, static output** (chosen by the owner over plain HTML/CSS), with case studies and project write-ups as Markdown content collections. Astro ships zero JavaScript by default, its templates read like plain HTML so the owner can maintain it, and built-in i18n routing makes a later Dutch version cheap. Hosting: **GitHub Pages** at `itsleloli.github.io`, built and deployed by a GitHub Actions workflow.
+**Astro, static output** (chosen by the owner over plain HTML/CSS), with case studies and project write-ups as Markdown content collections. Astro ships zero JavaScript by default, its templates read like plain HTML so the owner can maintain it, and built-in i18n routing makes a later Dutch version cheap. Hosting: **GitHub Pages** at `leandrobonora.nl` (custom domain, DNS at OVHcloud; `itsleloli.github.io` redirects there), built and deployed by a GitHub Actions workflow.
 
 This replaces an existing hand-written HTML + Bootstrap 4 site (game-development portfolio, 2023–2024) in the same repository.
 
